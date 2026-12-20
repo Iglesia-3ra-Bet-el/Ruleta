@@ -1,0 +1,11 @@
+RULETA DE MESAS - CENA 2026
+
+Esta versión tiene un diseño 2D sencillo en verde y crema, con detalles dorados discretos.
+Funciona sin Internet: no carga recursos externos.
+
+1. Extrae el ZIP.
+2. Abre la carpeta ruleta_cena2026_simple.
+3. Abre index.html con el navegador.
+4. Pulsa COMENZAR para girar la ruleta.
+
+Incluye las mesas 1 a 17 y evita repetir números hasta pulsar NUEVA RONDA.
